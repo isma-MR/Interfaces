@@ -23,7 +23,7 @@
         }
 
         @if (deliveryDate.toDateString() != tomorrow.toDateString()) {
-            <span class="c-article__delivery-date">Recibir el {{deliveryDate | date:"EEEE"}} {{deliveryDate.getDay()}} {{deliveryDate | date:"LLLL"}}</span>
+            <span class="c-article__delivery-date">Recibir el {{deliveryDate | date: "fullDate"   }}</span>
         } @else {
             <span class="c-article__delivery-date">Entrega mañana</span>
         }
